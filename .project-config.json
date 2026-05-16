@@ -1,0 +1,29 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+
+  "name": "ping_pong_app",
+  "path": "/home/ubuntu/ping_pong_app",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "ZHZFFy2aGwGrYT3Z2XKjd6",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "kz4GhNXBbKL7pYSCSfoAMK",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Sandy Mosaad",
+    "OWNER_OPEN_ID": "h3EqwKnH3va7WmwbP2DJXe",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "04d48c56-940b-4903-a6b4-c5ef6f2da92e",
+    "VITE_APP_ID": "VdEbaGBTsCPQB47WXoC6Bn",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Ping Pong Management App",
+    "VITE_FRONTEND_FORGE_API_KEY": "RpTPXqsyZ6iinU6PxnkUoi",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
